@@ -1,8 +1,10 @@
 package com.bank.model;
 
+import java.time.LocalDate;
+
 public class Account {
     Long accountNumber;
-    String password;
+    String bankName;
     Double balance;
     String accountType;
     LocalDate openingDate;
@@ -10,7 +12,7 @@ public class Account {
 
     public Account(java.lang.Long accountNumber, java.lang.String password, java.lang.Double balance, java.lang.String accountType, LocalDate openingDate, java.lang.Long mobileNumber) {
         this.accountNumber = accountNumber;
-        this.password = password;
+        this.bankName = bankName;
         this.balance = balance;
         this.accountType = accountType;
         this.openingDate = openingDate;
@@ -29,12 +31,12 @@ public class Account {
         this.accountNumber = accountNumber;
     }
 
-    public String getPassword() {
-        return password;
+    public String getbankName() {
+        return bankName;
     }
 
-    public void setPassword(String password) {
-        this.password = password;
+    public void setbankName(String password) {
+        this.bankName = password;
     }
 
     public Double getBalance() {
